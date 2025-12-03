@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prime Commerce Group - Amazon FBA Agency</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; color:#111; background:#fff; }
+    header { padding:80px 20px; text-align:center; background:#111; color:#ff9900; }
+    header h1 { font-size:42px; margin:0; }
+    header p { font-size:18px; margin-top:10px; opacity:0.9; }
+
+    section { padding:60px 20px; max-width:1100px; margin:auto; }
+    h2 { font-size:32px; margin-bottom:20px; }
+    .services { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:25px; }
+    .card { padding:25px; border:1px solid #eee; border-radius:10px; transition:0.2s; }
+    .card:hover { transform:translateY(-5px); box-shadow:0 6px 20px rgba(0,0,0,0.08); }
+
+    .cta { text-align:center; margin-top:60px; }
+    .cta a { background:#ff9900; color:#111; padding:15px 30px; border-radius:8px; text-decoration:none; font-weight:bold; }
+
+    .contact-form { max-width:600px; margin:auto; }
+    input, textarea { width:100%; padding:12px; margin-top:10px; border-radius:6px; border:1px solid #ccc; font-size:16px; }
+    button { margin-top:15px; padding:14px 28px; background:#000; color:#fff; border:none; border-radius:6px; font-size:16px; cursor:pointer; }
+    button:hover { background:#333; }
+
+    footer { text-align:center; padding:30px; font-size:14px; color:#777; }
+  </style>
+</head>
+<body>
+
+<nav style="position:fixed; top:0; left:0; width:100%; background:#000; padding:15px 20px; display:flex; justify-content:center; gap:30px; z-index:999;">
+  <a href="#top" style="color:#ff9900; text-decoration:none; font-weight:bold;">Inicio</a>
+  <a href="#servicios" style="color:#ff9900; text-decoration:none; font-weight:bold;">Servicios</a>
+  <a href="#sobre" style="color:#ff9900; text-decoration:none; font-weight:bold;">Sobre Nosotros</a>
+  <a href="#contacto" style="color:#ff9900; text-decoration:none; font-weight:bold;">Contacto</a>
+</nav>
+
+<header id="top" style="padding-top:120px;">
+  <h1>Prime Commerce Group</h1>
+  <p>Agencia especializada en Amazon FBA · PPC · Optimización · Crecimiento</p>
+</header>
+
+<section id="servicios">
+  <h2>Servicios</h2>
+  <div class="services">
+    <div class="card"><h3>PPC Management</h3><p>Gestión completa de campañas, optimización de ACOS, escalado y estrategia avanzada.</p></div>
+    <div class="card"><h3>Listing Optimization</h3><p>Mejora de títulos, bullet points, descripciones e imágenes para maximizar conversiones.</p></div>
+    <div class="card"><h3>Keyword Research</h3><p>Análisis profundo con Helium 10, Cerebro y Magnet para encontrar keywords rentables.</p></div>
+    <div class="card"><h3>Product Research</h3><p>Identificación de productos con alta demanda, bajo riesgo y potencial de crecimiento.</p></div>
+    <div class="card"><h3>Account Management</h3><p>Gestión integral de tu cuenta Amazon: soporte, cumplimiento y estrategia de marca.</p></div>
+    <div class="card"><h3>Analytics & Reporting</h3><p>Reportes claros y accionables para decisiones estratégicas basadas en datos.</p></div>
+  </div>
+
+  <div class="cta">
+    <a href="#contacto">Trabajemos juntos</a>
+  </div>
+</section>
+
+<section id="sobre"><h2>Sobre Nosotros</h2>
+  <p>En Prime Commerce Group nos especializamos en la gestión integral de Amazon FBA. Combinamos análisis de datos, optimización estratégica y ejecución profesional para escalar marcas dentro del marketplace más grande del mundo.</p>
+</section>
+
+<section>
+  <h2>Casos de Éxito</h2>
+  <p>Próximamente cargarás aquí imágenes y resultados de clientes.</p>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Completá el formulario y te responderé a la brevedad.</p>
+
+  <form class="contact-form" action="mailto:primecommercegp@gmail.com" method="POST">
+    <input type="text" name="nombre" placeholder="Tu nombre" required />
+    <input type="email" name="email" placeholder="Tu email" required />
+    <textarea name="mensaje" rows="5" placeholder="Tu mensaje" required></textarea>
+    <button type="submit">Enviar mensaje</button>
+  </form>
+</section>
+
+<footer>
+  © 2025 Prime Commerce Group · Agencia Amazon FBA
+<div style="text-align:center; margin-top:20px;"><a href="https://wa.me/5493543550390" style="color:#25D366; font-weight:bold;">WhatsApp: +54 9 3543 550390</a></div>
+<footer>
+
+<a href="https://wa.me/5493543550390" style="position:fixed; bottom:20px; right:20px; background:#25D366; color:#fff; padding:14px 18px; border-radius:50%; font-size:20px; text-decoration:none; box-shadow:0 4px 12px rgba(0,0,0,0.2);">💬</a>
+</body>
+</html>
